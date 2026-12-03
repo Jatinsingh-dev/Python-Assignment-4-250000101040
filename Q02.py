@@ -1,0 +1,3 @@
+nums = [12, 45, 7, 89, 23]
+print("Maximum:", max(nums))
+print("Minimum:", min(nums))
