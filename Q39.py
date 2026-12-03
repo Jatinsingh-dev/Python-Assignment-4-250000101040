@@ -1,0 +1,8 @@
+count = 0
+
+def increase():
+    global count
+    count += 1
+
+increase()
+print("Count:", count)   # 1
